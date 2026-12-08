@@ -1,0 +1,3 @@
+# Unsolicited demo concept, not an official website.
+User-agent: *
+Disallow: /
